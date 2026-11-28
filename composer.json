@@ -14,9 +14,9 @@
         "ext-dom": "*",
         "ext-mbstring": "*",
         "psr/log": "^1.0 || ^2.0 || ^3.0",
-        "symfony/dom-crawler": "^4.4.45 || ^6 || ^7",
-        "symfony/http-foundation": "^4.4.45 || ^6 || ^7",
-        "symfony/http-kernel": "^4.4.45 || ^6 || ^7",
+        "symfony/dom-crawler": "^4.4.45 || ^6 || ^7 || ^8",
+        "symfony/http-foundation": "^4.4.45 || ^6 || ^7 || ^8",
+        "symfony/http-kernel": "^4.4.45 || ^6 || ^7 || ^8",
         "twig/twig": "^2.15.4 || ^3"
     },
     "require-dev": {
